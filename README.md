@@ -4,7 +4,7 @@
 
 ### Predicting the winner of Valorant Champions 2026 using machine learning
 
-![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Status](https://img.shields.io/badge/status-finished-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -295,3 +295,9 @@ python main.py
 python simulate_champions_2026.py
 ```
 Fetches the latest results from vlr.gg on every run, so it can be re-run as Champions goes on.
+
+---
+
+## Use of AI
+
+I built this project myself. Only in its final stage did I bring in AI (Claude), as an experiment to see how much it could actually help me: reviewing the project, pointing out what kept the model from beating plain Elo, and helping implement the fixes. That work is documented in [`docs/superpowers/plans/`](docs/superpowers/plans/).
