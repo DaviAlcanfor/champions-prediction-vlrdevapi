@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 VCT Champions Prediction
+<img src="assets/banner.svg" alt="VCT Champions Prediction: XGBoost + dynamic Elo, 10,000 simulated brackets" width="100%">
 
 ### Predicting the winner of Valorant Champions 2026 using machine learning
 
